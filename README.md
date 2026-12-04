@@ -46,7 +46,6 @@ In this project, you:
 
 - **[Git](https://github.com/):** a GitHub account, to save and share your project.
 - **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
-- **[Notion template](https://www.notion.com/templates/sql-data-warehohhuse-project):** the project plan, ready to copy.
 - **[Notion project steps](https://kingsleyc-e.notion.site/Data-Warehouse-Project-2687e7e4eb9780319cb2c028b7b986a5?source=copy_link):** every phase and task of the project.
 
 ---
@@ -77,7 +76,7 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
 
-For more details, refer to [docs/requirements.md](docs/requiremenddts.md).
+For more details, refer to [docs/requirements.md](docs/requirements.md).
 
 ---
  
