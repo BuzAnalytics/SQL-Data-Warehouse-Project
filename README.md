@@ -24,7 +24,7 @@ sql-data-warehouse-project/
 ## 🏗️ Data Architecture
 
 The data architecture for this project follows Medallion Architecture **Bronze**, **Silver**, and **Gold** layers:
-![Data Architecture](02_docs/data_architecture.png)
+![Data Architecture](docs/data_architecture.png)
 
 1. **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
 2. **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
@@ -47,7 +47,7 @@ In this project, you:
 - **[Git](https://github.com/):** a GitHub account, to save and share your project.
 - **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
 - **[Notion template](https://www.notion.com/templates/sql-data-warehohhuse-project):** the project plan, ready to copy.
-- **[Notion project steps](https://thankful-pangolin-2ca.notion.site/SQL-Data-Warehohhuse-Project-16ed041640ef80489667cfe2f380b269?pvs=4):** every phase and task of the project.
+- **[Notion project steps](https://kingsleyc-e.notion.site/Data-Warehouse-Project-2687e7e4eb9780319cb2c028b7b986a5?source=copy_link):** every phase and task of the project.
 
 ---
 
@@ -77,7 +77,7 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
 
-For more details, refer to [02_docs/requirements.md](02_docs/requiremenddts.md).
+For more details, refer to [docs/requirements.md](docs/requiremenddts.md).
 
 ---
  
